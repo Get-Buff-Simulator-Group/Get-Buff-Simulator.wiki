@@ -1,6 +1,8 @@
 # Introduction
 Welcome to the **Get Buff Simulator** Information Wiki.
 
+***
+
 # What Will this wiki be about/include?
 This **Wiki** will include:
 * Info about **Get Buff Simulator**
